@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Quiz2</string>
+    <string-array name="numbers_array">
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+        <item>4</item>
+    </string-array>
+    <string-array name="screen_array">
+        <item>DiceRoller</item>
+        <item>BMI</item>
+    </string-array>
+
+    <string name="select_screen_prompt">Select screen</string>
+</resources>
